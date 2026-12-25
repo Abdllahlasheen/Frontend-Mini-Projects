@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.css.map">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>CRUD</title>
+</head>
+<body>
+<!--form=start  -->
+<div class="form">
+    <div class="container">
+           <div class="form-floating mb-4 mt-3">
+                    <input required type="text" class="form-control" id="productName" placeholder="name@example.com" />
+                    <label for="floatingInput">Product Name</label>
+                     <small id="userNameMessage" class="text-danger"></small>
+            </div>
+            <div class="form-floating mb-4 mt-3">
+                    <select class="form-select" id="productType" aria-label="Floating label select example">
+                        <option selected>Products</option>
+                        <option value="Mobile">Mobile</option>
+                        <option value="TV">Tv</option>
+                        <option value="Laptop">Laptop</option>
+                    </select>
+                    <label for="productType">Choose Type Of Product</label>
+            </div>
+            <div class="form-floating mb-4 mt-3">
+                    <input required type="text" class="form-control" id="productPrice" placeholder="Password" />
+                    <label for="floatingPassword">Product Price</label>
+                    <small id="priceMessage"></small>
+            </div>
+            <div class="form-floating mb-4 mt-3">
+                    <textarea required class="form-control" style="height: 100px" placeholder="Leave a comment here" id="productdesc"></textarea>
+                    <label for="floatingTextarea">Description</label>
+                    <small id="descriptionMessage"></small>
+            </div>
+            <div class="form-floating mb-4 mt-3">
+                    <input required  type="file" class="form-control" id="productimage" />
+                   
+            </div>
+            <button type="submit" class="btn btn-primary rounded-pill" onclick="products()" id="addBtn">Add Product</button>
+            <button type="submit" class="btn btn-warning rounded-pill d-none" onclick="updateProduct()" id="updateBtn">Update Product</button>
+    </div>
+</div>
+<!-- form-end  -->
+
+<!-- display-start -->
+ <div class="display">
+    <div class="container mt-5">
+        <div style="display: flex;
+    justify-content: center;
+    align-items: center;
+">
+        <span style="position: absolute; left: 923px;"><i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i></span>
+        <input required type="search" oninput="searchProduct()" id="productsearch" placeholder="Search For Product" class="form-control my-3 w-50 m-auto" />
+        </div>
+        <div class="row" id="rowData">
+        </div>
+    </div>
+ </div>
+<!-- display-end -->
+
+
+
+
+
+
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="./js/bootstrap.bundle.js.map"></script> -->
+    <script src="./js/main.js"></script>
+    
+</body>
+</html>

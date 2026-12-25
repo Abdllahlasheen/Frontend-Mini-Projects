@@ -1,0 +1,263 @@
+/* header-start  */
+header .navbar {
+    background-color: rgba(0, 0, 0, 0.493) !important;
+    height: 13%;
+    
+}
+body{
+    overflow-x: hidden;
+}
+header .navbar a{
+color: white !important; 
+}
+
+/* header-end  */
+
+/* main-start  */
+main{
+    
+    height: 100vh;
+    background-image: url(../images/intro-bg.jpg);
+    background-size: cover;
+        position: relative;
+    top: -50px;
+    z-index: 10;
+    
+}
+main::before{
+    content: '';
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.541);
+    left: 0;
+
+}
+main .btn {
+    background-color: transparent;
+    font-size: 20px;
+    padding: 15px;
+    color: #20c997;
+    border: solid;
+    border-color: #20c997;
+    border-radius: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 10px;
+    transition: all 0.3s;
+    z-index: 10;
+}
+main .btn:hover{
+    background-color: teal;
+    color: white;
+}
+/* main-end  */
+
+/* about-start */
+.content{
+    /* background-color: red; */
+    text-align: start;
+    width: 80%;
+    height: 100Vh;
+}
+.form{
+    /* background-color: green; */
+    width: 20%;
+    height: 100Vh;
+    z-index: 20;
+}
+.form .btn {
+    background-color: #20c997;
+    font-size: 15px;
+    padding: 15px;
+    color: white;
+    border: solid;
+    border-color: #20c997;
+    border-radius: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+.form .btn:hover{
+    
+    background-color: #049c6f;
+}
+
+.title {
+    position: relative;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.title h2 {
+    font-size: 140px;
+    color: #f1f1f1;
+    margin: 0;
+    position: relative;
+    left: 170px;
+    font-weight: 700;
+    top: -85px;
+}
+
+.title h3 {
+    position: absolute;
+    top: 25px;
+    left: 53%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+}
+
+.title h3::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background-color: #20c997;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -15px;
+}
+.foot{
+    margin-top: -126px !important;
+    color: #333 !important;
+}
+/* about-end */
+
+
+/* Resume-start  */
+.resume .container .about{
+    width: fit-content;
+    height: fit-content;
+
+}
+.resume .container .cards .card h5{
+    
+    
+}
+.resume .container .cards .card h5::after {
+  content: '';
+    position: relative;
+    display: block;
+    top: -21px;
+    width: 102px;
+    left: -3px;
+    border-radius: 25px;
+    height: 18px;
+    background-color: #20c996ab;
+
+}
+.resume .container  .skills h5::after {
+    content: '';
+    position: relative;
+    display: block;
+    top: -20px;
+    width: 111px;
+    left: -3px;
+    border-radius: 25px;
+    height: 21px;
+    background-color: #20c996ab;
+}
+progress{
+    width: 100%;
+
+}
+.skill-btn  {
+    background-color: #f3f7f6;
+    font-size: 15px;
+    padding: 15px;
+    color: white;
+    border: solid;
+    border-color: #566661;
+    border-radius: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 10px;
+    transition: all 0.3s;
+    position: absolute;
+    left: 43%;
+}
+.skill-btn:hover{
+    background-color: #202221;
+    border-color: #202221;
+}
+/* Resume-end */
+
+/* work-start */
+.work .container .nav-work ul{
+    position: relative;
+    left: 35%;
+    top: -60px;
+}
+.work .container .nav-work ul .nav-item{
+        margin-right: 20px;
+}
+
+
+/* work-end */
+ .work-card .container img {
+    width: 350px;
+    object-fit: cover;
+    display: block;
+}
+.nav-all{
+    border-bottom: 2px solid green;
+    
+}
+.work-card .index {
+    position: relative;
+    overflow: hidden;
+}
+
+.work-card .index::before {
+    content: attr(data-work);
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: white;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+.work-card .index:hover::before{
+   opacity: 1;
+}
+/* work-end */
+/* client-start */
+.client .client-card img{
+    width: 100px;
+    
+    height: 80px;
+    border-radius: 50%;
+}
+.client .client-card .card .content{
+    width: fit-content;
+    height: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.new {
+    width: 40%;
+}
+
+footer{
+    width: 100%;
+    height: 150px;
+    background-color: #f1f1f1;
+
+}
